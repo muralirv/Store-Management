@@ -1,0 +1,144 @@
+/* =============================
+   PAGE WRAPPER
+   ============================= */
+   .items-page {
+    padding: 30px;
+}
+  
+/* =============================
+   HEADER AREA
+   ============================= */
+.items-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 0.1px solid rgb(212, 206, 206);
+}
+  
+.back-btn {
+    padding: 8px 14px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 0.1px solid rgb(219, 214, 214);
+    background: none;
+    color: #4a90e2;
+    cursor: pointer;
+}
+  
+.items-header h1 {
+    margin: 0 auto;
+    font-size: 28px;
+    color: #4a90e2;
+    position: absolute;
+    left: 45%;
+}
+  
+.add-item-btn {
+    position: absolute;
+    right: 40px;
+    padding: 10px 18px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+  
+/* =============================
+   TABLE DESIGN
+   ============================= */
+.items-table {
+    margin-top: 5%;
+    margin-left: 20%;
+    width: 60%;
+    background: #fff;
+    border-collapse: collapse;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+  
+.items-table th, 
+.items-table td {
+    padding: 14px;
+    text-align: left;
+    font-size: 17px;
+    border-bottom: 1px solid #eee;
+}
+  
+.items-table th {
+    background: #8ebaec;
+    font-weight: bold;
+    color: #fff;
+}
+  
+.items-table tr {
+    transition: background 0.2s ease;
+}
+  
+.items-table tr:hover {
+    background: #f5f9ff;
+}
+  
+/* =============================
+   ACTION BUTTON SLIDE-IN ANIMATION
+   ============================= */
+
+/* table cell for action column */
+.action-cell {
+    position: relative;
+    width: 150px;
+}
+
+/* action buttons wrapper (animated) */
+.action-btns {
+    display: flex;
+    gap: 8px;
+
+    opacity: 0;
+    transform: translateX(25px);
+    transition: all 0.35s ease;
+}
+
+/* on row hover → animate buttons into view */
+.items-table tr:hover .action-btns {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* default hide state */
+.items-table tr .action-btns {
+    opacity: 0;
+    transform: translateX(25px);
+}
+  
+.edit-btn1 {
+    background: white;
+    color: #4a90e2;
+    font-size: 16px;
+    padding: 6px 12px;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    cursor: pointer;
+}
+  
+.delete-btn1 {
+    background: white;
+    color: #e24a4a;
+    font-size: 16px;
+    margin-left: 20px;
+    padding: 6px 12px;
+    border: 1px solid #eec0c0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+  
+.edit-btn1:hover {
+    background: #e9f2ff;
+}
+  
+.delete-btn1:hover {
+    background: #ffe7e7;
+}

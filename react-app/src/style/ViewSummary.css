@@ -1,0 +1,129 @@
+
+.viewSummary-btn {
+  margin-left: 10px;
+  padding: 10px 16px;
+  background: #4c8ef7;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  position: absolute;
+  top: 15%;
+  right: 31%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.viewSummary-btn:hover {
+  background: #2563eb;
+}
+
+.vs-container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.vs-back-btn {
+  padding: 8px 15px;
+  background: none;
+  color: #2563eb;
+  border: 1px solid rgb(194, 194, 194);
+  font-size: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.vs-title {
+  margin-bottom: 20px;
+  margin-left: 25px;
+  color: #2563eb;
+  display: inline-block;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#hr{
+  border-bottom: 1px solid rgb(233, 230, 230);
+  margin-bottom: 40px;
+}
+.vs-form {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  align-items: flex-end;
+}
+
+.vs-input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.vs-label {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.vs-input {
+  width: 200px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.vs-submit-btn {
+  padding: 10px 18px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  height: 44px;
+}
+
+.vs-submit-btn:hover {
+  background: #2563eb;
+}
+
+.vs-output {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.vs-card1 {
+  width: 80%;
+  margin-left: 10%;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.vs-card1 p,h3 {
+  /* margin-left: 10%;\\\ */
+  padding: 10px;
+}
+
+.vs-card {
+  width: 80%;
+  margin-left: 10%;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.vs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.vs-table th,
+.vs-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.vs-table th {
+  background: #ececec;
+}

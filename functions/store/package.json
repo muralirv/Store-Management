@@ -1,0 +1,10 @@
+{
+	"name": "store",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "1muralirv@gmail.com",
+	"dependencies": {
+		"express": "^5.1.0",
+		"zcatalyst-sdk-node": "latest"
+	}
+}

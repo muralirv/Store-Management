@@ -1,0 +1,310 @@
+/* ============================= */
+/* ORDER TABLE LAYOUT */
+/* ============================= */
+
+.order-table-container {
+    padding: 30px 40px;
+}
+
+.order-table {
+    margin-left: 10%;
+    width: 80%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.order-table th {
+    background: #f2f2f2;
+    padding: 14px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 1px solid #ddd;
+}
+
+.order-table td {
+    padding: 14px;
+    font-size: 15px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+}
+
+.order-table tbody tr:hover {
+    background: #fafafa;
+    cursor: pointer;
+}
+
+/* =============================== */
+/* ACTION BUTTON SLIDE EFFECT */
+/* =============================== */
+
+.action-cell {
+    position: relative;
+    width: 160px;
+}
+
+/* Default hidden (slide from right) */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    opacity: 0;
+    transform: translateX(25px);
+    transition: all 0.3s ease-out;
+}
+
+/* Hover row → fade + left slide */
+.order-table tbody tr:hover .action-buttons {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Stop row click inside actions */
+.action-cell {
+    pointer-events: none;
+}
+.action-buttons button {
+    pointer-events: auto;
+}
+
+/* ============================= */
+/* EDIT & DELETE BUTTONS */
+/* ============================= */
+
+.edit-btn,
+.delete-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.edit-btn {
+    background: #4a90e2;
+    color: white;
+}
+
+.edit-btn:hover {
+    background: #357ac8;
+}
+
+.delete-btn {
+    background: #e24a4a;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #c73737;
+}
+
+/* ============================= */
+/* VIEW ORDER POPUP */
+/* ============================= */
+
+.view-modal-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 50;
+}
+
+.view-modal-card {
+    width: 420px;
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    animation: popupShow 0.25s ease-out;
+}
+
+@keyframes popupShow {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.view-item-row {
+    display: grid;
+    grid-template-columns: 1fr 60px 70px;
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.view-item-row:last-child {
+    border-bottom: none;
+}
+
+.view-buttons {
+    margin-top: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.close-view-btn {
+    background: #777;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ============================= */
+/* ORDER DROPDOWN */
+/* ============================= */
+
+.order-dropdown {
+    position: absolute;
+    top: 90px;
+    right: 40px;
+    width: 470px;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+    border-radius: 12px;
+    z-index: 2;
+}
+
+.order-row {
+    display: grid;
+    grid-template-columns: 200px 50px 40px;
+    align-items: center;
+    gap: 40px;
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown11 {
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+.qty-input {
+    width: 70px;
+    padding: 6px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.add-row-btn {
+    display: flex;
+    justify-content: end;
+    margin-top: 6px;
+    margin-bottom: 5px;
+}
+
+.btn {
+    width: 100px;
+    padding: 6px 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn.add {
+    background: #ddd;
+}
+
+.btn.remove {
+    background: #ff4d4d;
+    color: white;
+}
+
+.total {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.cancel-btn {
+    background: gray;
+    padding: 8px 16px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.order-btn {
+    background: green;
+    padding: 8px 16px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* ============================= */
+/* EDIT STATUS MODAL */
+/* ============================= */
+
+.modal-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-card {
+    background: white;
+    padding: 25px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.modal-buttons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.save-btn {
+    background: #29a329;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: #999;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.status-dropdown {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #c7c7c7;
+    border-radius: 8px;
+    background: #ffffff;
+    cursor: pointer;
+}
